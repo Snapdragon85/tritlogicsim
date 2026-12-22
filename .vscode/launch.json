@@ -1,0 +1,23 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "vmArgs": "--module-path \"C:/Users/plush/Downloads/openjfx-27.0.1.1_windows-x64_bin-sdk/javafx-sdk-27.0.1.1/lib\" --add-modules javafx.control,javafx.swing,javafx.media",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Launcher",
+            "request": "launch",
+            "vmArgs": "--module-path \"C:/Users/plush/Downloads/openjfx-27.0.1.1_windows-x64_bin-sdk/javafx-sdk-27.0.1.1/lib\" --add-modules javafx.control,javafx.swing,javafx.media",
+            "mainClass": "Launcher",
+            "projectName": "tritlogicsim_dcde0c82"
+        }
+    ]
+}
